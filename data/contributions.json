@@ -6,17 +6,12 @@
     "longest_streak": 0,
     "longest_streak_range": "",
     "active_days": 0,
-    "total_days": 369,
+    "total_days": 370,
     "active_percentage": 0,
     "best_day_count": 0,
     "best_day_date": "",
     "avg_per_active_day": 180.0,
     "monthly_contributions": [
-      {
-        "label": "J",
-        "count": 0,
-        "month_name": "Jan"
-      },
       {
         "label": "F",
         "count": 0,
@@ -71,6 +66,11 @@
         "label": "D",
         "count": 0,
         "month_name": "Dec"
+      },
+      {
+        "label": "J",
+        "count": 0,
+        "month_name": "Jan"
       }
     ]
   },
@@ -2656,6 +2656,13 @@
       "count": 0,
       "level": 0,
       "weekday": 4,
+      "week": 52
+    },
+    {
+      "date": "2027-01-01",
+      "count": 0,
+      "level": 0,
+      "weekday": 5,
       "week": 52
     }
   ]
